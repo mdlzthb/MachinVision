@@ -1,0 +1,1535 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\hongx\\source\\repos\\MachineVision\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{49C6CDF1-C6FC-4377-9819-506F6BC37C5D}|..\\MachineVision.Refect\\MachineVision.Refect.csproj|c:\\users\\hongx\\source\\repos\\machinevision.refect\\viewmodels\\editprojectviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{49C6CDF1-C6FC-4377-9819-506F6BC37C5D}|..\\MachineVision.Refect\\MachineVision.Refect.csproj|c:\\users\\hongx\\source\\repos\\machinevision.refect\\views\\editprojectview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{49C6CDF1-C6FC-4377-9819-506F6BC37C5D}|..\\MachineVision.Refect\\MachineVision.Refect.csproj|c:\\users\\hongx\\source\\repos\\machinevision.refect\\machinevision.refect.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{49C6CDF1-C6FC-4377-9819-506F6BC37C5D}|..\\MachineVision.Refect\\MachineVision.Refect.csproj|c:\\users\\hongx\\source\\repos\\machinevision.refect\\service\\targetservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{28DFF22B-5C72-4EF8-B037-FA7F84D7AEDA}|..\\MachineVision.Shared\\MachineVision.Shared.csproj|c:\\users\\hongx\\source\\repos\\machinevision.shared\\controls\\refecteditview.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{49C6CDF1-C6FC-4377-9819-506F6BC37C5D}|..\\MachineVision.Refect\\MachineVision.Refect.csproj|c:\\users\\hongx\\source\\repos\\machinevision.refect\\views\\editprojectview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{49C6CDF1-C6FC-4377-9819-506F6BC37C5D}|..\\MachineVision.Refect\\MachineVision.Refect.csproj|c:\\users\\hongx\\source\\repos\\machinevision.refect\\service\\projectservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{49C6CDF1-C6FC-4377-9819-506F6BC37C5D}|..\\MachineVision.Refect\\MachineVision.Refect.csproj|c:\\users\\hongx\\source\\repos\\machinevision.refect\\models\\rectanglelocationmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{49C6CDF1-C6FC-4377-9819-506F6BC37C5D}|..\\MachineVision.Refect\\MachineVision.Refect.csproj|c:\\users\\hongx\\source\\repos\\machinevision.refect\\extension\\rectangleextension.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{49C6CDF1-C6FC-4377-9819-506F6BC37C5D}|..\\MachineVision.Refect\\MachineVision.Refect.csproj|c:\\users\\hongx\\source\\repos\\machinevision.refect\\viewmodels\\createprojectviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{49C6CDF1-C6FC-4377-9819-506F6BC37C5D}|..\\MachineVision.Refect\\MachineVision.Refect.csproj|c:\\users\\hongx\\source\\repos\\machinevision.refect\\viewmodels\\defectviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{49C6CDF1-C6FC-4377-9819-506F6BC37C5D}|..\\MachineVision.Refect\\MachineVision.Refect.csproj|c:\\users\\hongx\\source\\repos\\machinevision.refect\\views\\defectview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{28DFF22B-5C72-4EF8-B037-FA7F84D7AEDA}|..\\MachineVision.Shared\\MachineVision.Shared.csproj|c:\\users\\hongx\\source\\repos\\machinevision.shared\\controls\\imageeditview.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{49C6CDF1-C6FC-4377-9819-506F6BC37C5D}|..\\MachineVision.Refect\\MachineVision.Refect.csproj|c:\\users\\hongx\\source\\repos\\machinevision.refect\\defectmodule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{28DFF22B-5C72-4EF8-B037-FA7F84D7AEDA}|..\\MachineVision.Shared\\MachineVision.Shared.csproj|c:\\users\\hongx\\source\\repos\\machinevision.shared\\controls\\hdrawingobjectinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{28DFF22B-5C72-4EF8-B037-FA7F84D7AEDA}|..\\MachineVision.Shared\\MachineVision.Shared.csproj|c:\\users\\hongx\\source\\repos\\machinevision.shared\\controls\\refecteditview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{28DFF22B-5C72-4EF8-B037-FA7F84D7AEDA}|..\\MachineVision.Shared\\MachineVision.Shared.csproj|c:\\users\\hongx\\source\\repos\\machinevision.shared\\controls\\imageeditview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{28DFF22B-5C72-4EF8-B037-FA7F84D7AEDA}|..\\MachineVision.Shared\\MachineVision.Shared.csproj|c:\\users\\hongx\\source\\repos\\machinevision.shared\\themes\\generic.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{28DFF22B-5C72-4EF8-B037-FA7F84D7AEDA}|..\\MachineVision.Shared\\MachineVision.Shared.csproj|c:\\users\\hongx\\source\\repos\\machinevision.shared\\setting\\templatesetting.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{28DFF22B-5C72-4EF8-B037-FA7F84D7AEDA}|..\\MachineVision.Shared\\MachineVision.Shared.csproj|c:\\users\\hongx\\source\\repos\\machinevision.shared\\service\\tables\\baseentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{28DFF22B-5C72-4EF8-B037-FA7F84D7AEDA}|..\\MachineVision.Shared\\MachineVision.Shared.csproj|c:\\users\\hongx\\source\\repos\\machinevision.shared\\service\\tables\\project.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{28DFF22B-5C72-4EF8-B037-FA7F84D7AEDA}|..\\MachineVision.Shared\\MachineVision.Shared.csproj|c:\\users\\hongx\\source\\repos\\machinevision.shared\\service\\iprojectservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{28DFF22B-5C72-4EF8-B037-FA7F84D7AEDA}|..\\MachineVision.Shared\\MachineVision.Shared.csproj|c:\\users\\hongx\\source\\repos\\machinevision.shared\\setting\\rectanglesetting.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{49C6CDF1-C6FC-4377-9819-506F6BC37C5D}|..\\MachineVision.Refect\\MachineVision.Refect.csproj|c:\\users\\hongx\\source\\repos\\machinevision.refect\\ui\\imagefile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{49C6CDF1-C6FC-4377-9819-506F6BC37C5D}|..\\MachineVision.Refect\\MachineVision.Refect.csproj|c:\\users\\hongx\\source\\repos\\machinevision.refect\\defectprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{49C6CDF1-C6FC-4377-9819-506F6BC37C5D}|..\\MachineVision.Refect\\MachineVision.Refect.csproj|c:\\users\\hongx\\source\\repos\\machinevision.refect\\views\\createprojectview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{49C6CDF1-C6FC-4377-9819-506F6BC37C5D}|..\\MachineVision.Refect\\MachineVision.Refect.csproj|c:\\users\\hongx\\source\\repos\\machinevision.refect\\views\\createprojectview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{49C6CDF1-C6FC-4377-9819-506F6BC37C5D}|..\\MachineVision.Refect\\MachineVision.Refect.csproj|c:\\users\\hongx\\source\\repos\\machinevision.refect\\views\\defectview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BE37E473-94D6-44B5-BC4B-1EA9F888FA09}|..\\MachineVision.OcrMatch\\MachineVision.OcrMatch.csproj|c:\\users\\hongx\\source\\repos\\machinevision.ocrmatch\\views\\qrcodeview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BE37E473-94D6-44B5-BC4B-1EA9F888FA09}|..\\MachineVision.OcrMatch\\MachineVision.OcrMatch.csproj|c:\\users\\hongx\\source\\repos\\machinevision.ocrmatch\\machinevision.ocrmatch.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CB957B8D-2D07-4F8A-8A90-BE3410F28F71}|MachineVision.csproj|c:\\users\\hongx\\source\\repos\\machinevision\\views\\mainview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{CB957B8D-2D07-4F8A-8A90-BE3410F28F71}|MachineVision.csproj|solutionrelative:views\\mainview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CB957B8D-2D07-4F8A-8A90-BE3410F28F71}|MachineVision.csproj|c:\\users\\hongx\\source\\repos\\machinevision\\machinevision.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{CB957B8D-2D07-4F8A-8A90-BE3410F28F71}|MachineVision.csproj|solutionrelative:machinevision.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{41238BC7-743B-4B80-9707-43DB445AB8FA}|..\\MachineVision.Core\\MachineVision.Core.csproj|c:\\users\\hongx\\source\\repos\\machinevision.core\\dialogviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{41238BC7-743B-4B80-9707-43DB445AB8FA}|..\\MachineVision.Core\\MachineVision.Core.csproj|c:\\users\\hongx\\source\\repos\\machinevision.core\\navigationviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CB957B8D-2D07-4F8A-8A90-BE3410F28F71}|MachineVision.csproj|c:\\users\\hongx\\source\\repos\\machinevision\\services\\inavigationmenuservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CB957B8D-2D07-4F8A-8A90-BE3410F28F71}|MachineVision.csproj|solutionrelative:services\\inavigationmenuservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CB957B8D-2D07-4F8A-8A90-BE3410F28F71}|MachineVision.csproj|c:\\users\\hongx\\source\\repos\\machinevision\\services\\navigationmenuservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CB957B8D-2D07-4F8A-8A90-BE3410F28F71}|MachineVision.csproj|solutionrelative:services\\navigationmenuservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{28DFF22B-5C72-4EF8-B037-FA7F84D7AEDA}|..\\MachineVision.Shared\\MachineVision.Shared.csproj|c:\\users\\hongx\\source\\repos\\machinevision.shared\\service\\baseservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CB957B8D-2D07-4F8A-8A90-BE3410F28F71}|MachineVision.csproj|c:\\users\\hongx\\source\\repos\\machinevision\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CB957B8D-2D07-4F8A-8A90-BE3410F28F71}|MachineVision.csproj|solutionrelative:app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CB957B8D-2D07-4F8A-8A90-BE3410F28F71}|MachineVision.csproj|c:\\users\\hongx\\source\\repos\\machinevision\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{CB957B8D-2D07-4F8A-8A90-BE3410F28F71}|MachineVision.csproj|solutionrelative:app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{41238BC7-743B-4B80-9707-43DB445AB8FA}|..\\MachineVision.Core\\MachineVision.Core.csproj|c:\\users\\hongx\\source\\repos\\machinevision.core\\measure\\measureservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{41238BC7-743B-4B80-9707-43DB445AB8FA}|..\\MachineVision.Core\\MachineVision.Core.csproj|c:\\users\\hongx\\source\\repos\\machinevision.core\\extension\\hwindowextension.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{28DFF22B-5C72-4EF8-B037-FA7F84D7AEDA}|..\\MachineVision.Shared\\MachineVision.Shared.csproj|c:\\users\\hongx\\source\\repos\\machinevision.shared\\extension\\hwindowextension.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{28DFF22B-5C72-4EF8-B037-FA7F84D7AEDA}|..\\MachineVision.Shared\\MachineVision.Shared.csproj|c:\\users\\hongx\\source\\repos\\machinevision.shared\\extension\\appmapper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{41238BC7-743B-4B80-9707-43DB445AB8FA}|..\\MachineVision.Core\\MachineVision.Core.csproj|c:\\users\\hongx\\source\\repos\\machinevision.core\\machinevision.core.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AA4F9202-85CF-4B1B-ABC6-C17AE79CE302}|..\\MachineVision.TemplateMatch\\MachineVision.TemplateMatch.csproj|c:\\users\\hongx\\source\\repos\\machinevision.templatematch\\views\\shapeview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AA4F9202-85CF-4B1B-ABC6-C17AE79CE302}|..\\MachineVision.TemplateMatch\\MachineVision.TemplateMatch.csproj|c:\\users\\hongx\\source\\repos\\machinevision.templatematch\\views\\nccview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AA4F9202-85CF-4B1B-ABC6-C17AE79CE302}|..\\MachineVision.TemplateMatch\\MachineVision.TemplateMatch.csproj|c:\\users\\hongx\\source\\repos\\machinevision.templatematch\\views\\drawshapeview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BE37E473-94D6-44B5-BC4B-1EA9F888FA09}|..\\MachineVision.OcrMatch\\MachineVision.OcrMatch.csproj|c:\\users\\hongx\\source\\repos\\machinevision.ocrmatch\\views\\barcodeview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0898F439-DFEF-47CA-A476-1330BDDDC5E0}|..\\MachineVision.ObjectMeasure\\MachineVision.ObjectMeasure.csproj|c:\\users\\hongx\\source\\repos\\machinevision.objectmeasure\\views\\circlemeasureview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{28DFF22B-5C72-4EF8-B037-FA7F84D7AEDA}|..\\MachineVision.Shared\\MachineVision.Shared.csproj|c:\\users\\hongx\\source\\repos\\machinevision.shared\\machinevision.shared.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AA4F9202-85CF-4B1B-ABC6-C17AE79CE302}|..\\MachineVision.TemplateMatch\\MachineVision.TemplateMatch.csproj|c:\\users\\hongx\\source\\repos\\machinevision.templatematch\\viewmodels\\localdeformableviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AA4F9202-85CF-4B1B-ABC6-C17AE79CE302}|..\\MachineVision.TemplateMatch\\MachineVision.TemplateMatch.csproj|c:\\users\\hongx\\source\\repos\\machinevision.templatematch\\views\\localdeformableview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{41238BC7-743B-4B80-9707-43DB445AB8FA}|..\\MachineVision.Core\\MachineVision.Core.csproj|c:\\users\\hongx\\source\\repos\\machinevision.core\\localdeformable\\localdeformableservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AA4F9202-85CF-4B1B-ABC6-C17AE79CE302}|..\\MachineVision.TemplateMatch\\MachineVision.TemplateMatch.csproj|c:\\users\\hongx\\source\\repos\\machinevision.templatematch\\viewmodels\\nccviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AA4F9202-85CF-4B1B-ABC6-C17AE79CE302}|..\\MachineVision.TemplateMatch\\MachineVision.TemplateMatch.csproj|c:\\users\\hongx\\source\\repos\\machinevision.templatematch\\viewmodels\\shapeviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{41238BC7-743B-4B80-9707-43DB445AB8FA}|..\\MachineVision.Core\\MachineVision.Core.csproj|c:\\users\\hongx\\source\\repos\\machinevision.core\\shapemodel\\inputtemplateparemeters.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{41238BC7-743B-4B80-9707-43DB445AB8FA}|..\\MachineVision.Core\\MachineVision.Core.csproj|c:\\users\\hongx\\source\\repos\\machinevision.core\\shared\\templatematchresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{41238BC7-743B-4B80-9707-43DB445AB8FA}|..\\MachineVision.Core\\MachineVision.Core.csproj|c:\\users\\hongx\\source\\repos\\machinevision.core\\localdeformable\\localdeformablerunparameters.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AA4F9202-85CF-4B1B-ABC6-C17AE79CE302}|..\\MachineVision.TemplateMatch\\MachineVision.TemplateMatch.csproj|c:\\users\\hongx\\source\\repos\\machinevision.templatematch\\viewmodels\\drawshapeviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Program Files\\dotnet\\sdk\\8.0.400\\Sdks\\Microsoft.NET.Sdk\\targets\\Microsoft.NET.Sdk.targets||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CB957B8D-2D07-4F8A-8A90-BE3410F28F71}|MachineVision.csproj|c:\\users\\hongx\\source\\repos\\machinevision\\assemblyinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CB957B8D-2D07-4F8A-8A90-BE3410F28F71}|MachineVision.csproj|solutionrelative:assemblyinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{41238BC7-743B-4B80-9707-43DB445AB8FA}|..\\MachineVision.Core\\MachineVision.Core.csproj|c:\\users\\hongx\\source\\repos\\machinevision.core\\templatematch\\templatetype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AA4F9202-85CF-4B1B-ABC6-C17AE79CE302}|..\\MachineVision.TemplateMatch\\MachineVision.TemplateMatch.csproj|c:\\users\\hongx\\source\\repos\\machinevision.templatematch\\templatematchmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0898F439-DFEF-47CA-A476-1330BDDDC5E0}|..\\MachineVision.ObjectMeasure\\MachineVision.ObjectMeasure.csproj|c:\\users\\hongx\\source\\repos\\machinevision.objectmeasure\\viewmodels\\circlemeasureviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0898F439-DFEF-47CA-A476-1330BDDDC5E0}|..\\MachineVision.ObjectMeasure\\MachineVision.ObjectMeasure.csproj|c:\\users\\hongx\\source\\repos\\machinevision.objectmeasure\\views\\circlemeasureview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{41238BC7-743B-4B80-9707-43DB445AB8FA}|..\\MachineVision.Core\\MachineVision.Core.csproj|c:\\users\\hongx\\source\\repos\\machinevision.core\\measure\\measurerunparameters.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AA4F9202-85CF-4B1B-ABC6-C17AE79CE302}|..\\MachineVision.TemplateMatch\\MachineVision.TemplateMatch.csproj|c:\\users\\hongx\\source\\repos\\machinevision.templatematch\\machinevision.templatematch.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{41238BC7-743B-4B80-9707-43DB445AB8FA}|..\\MachineVision.Core\\MachineVision.Core.csproj|c:\\users\\hongx\\source\\repos\\machinevision.core\\shared\\baseparameters.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0898F439-DFEF-47CA-A476-1330BDDDC5E0}|..\\MachineVision.ObjectMeasure\\MachineVision.ObjectMeasure.csproj|c:\\users\\hongx\\source\\repos\\machinevision.objectmeasure\\objectmeasuremodule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0898F439-DFEF-47CA-A476-1330BDDDC5E0}|..\\MachineVision.ObjectMeasure\\MachineVision.ObjectMeasure.csproj|c:\\users\\hongx\\source\\repos\\machinevision.objectmeasure\\machinevision.objectmeasure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CB957B8D-2D07-4F8A-8A90-BE3410F28F71}|MachineVision.csproj|c:\\users\\hongx\\source\\repos\\machinevision\\viewmodels\\settingviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CB957B8D-2D07-4F8A-8A90-BE3410F28F71}|MachineVision.csproj|solutionrelative:viewmodels\\settingviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CB957B8D-2D07-4F8A-8A90-BE3410F28F71}|MachineVision.csproj|c:\\users\\hongx\\source\\repos\\machinevision\\viewmodels\\mainviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CB957B8D-2D07-4F8A-8A90-BE3410F28F71}|MachineVision.csproj|solutionrelative:viewmodels\\mainviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\hongx\\AppData\\Local\\Temp\\.vsdbgsrc\\a7b133b35b4405e1c91289f2d5eb4a63a4ce8c6ee5e22762c8e07074db17714d\\DelegateCommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CB957B8D-2D07-4F8A-8A90-BE3410F28F71}|MachineVision.csproj|c:\\users\\hongx\\source\\repos\\machinevision\\viewmodels\\dashboardviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CB957B8D-2D07-4F8A-8A90-BE3410F28F71}|MachineVision.csproj|solutionrelative:viewmodels\\dashboardviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CB957B8D-2D07-4F8A-8A90-BE3410F28F71}|MachineVision.csproj|c:\\users\\hongx\\source\\repos\\machinevision\\models\\navigationitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CB957B8D-2D07-4F8A-8A90-BE3410F28F71}|MachineVision.csproj|solutionrelative:models\\navigationitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BE37E473-94D6-44B5-BC4B-1EA9F888FA09}|..\\MachineVision.OcrMatch\\MachineVision.OcrMatch.csproj|c:\\users\\hongx\\source\\repos\\machinevision.ocrmatch\\ocrmodule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{41238BC7-743B-4B80-9707-43DB445AB8FA}|..\\MachineVision.Core\\MachineVision.Core.csproj|c:\\users\\hongx\\source\\repos\\machinevision.core\\ocr\\qrcodeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{41238BC7-743B-4B80-9707-43DB445AB8FA}|..\\MachineVision.Core\\MachineVision.Core.csproj|c:\\users\\hongx\\source\\repos\\machinevision.core\\ocr\\ocrmatchresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BE37E473-94D6-44B5-BC4B-1EA9F888FA09}|..\\MachineVision.OcrMatch\\MachineVision.OcrMatch.csproj|c:\\users\\hongx\\source\\repos\\machinevision.ocrmatch\\viewmodels\\qrcodeviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BE37E473-94D6-44B5-BC4B-1EA9F888FA09}|..\\MachineVision.OcrMatch\\MachineVision.OcrMatch.csproj|c:\\users\\hongx\\source\\repos\\machinevision.ocrmatch\\viewmodels\\barcodeviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{41238BC7-743B-4B80-9707-43DB445AB8FA}|..\\MachineVision.Core\\MachineVision.Core.csproj|c:\\users\\hongx\\source\\repos\\machinevision.core\\nccmodel\\nccrunparameters.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{41238BC7-743B-4B80-9707-43DB445AB8FA}|..\\MachineVision.Core\\MachineVision.Core.csproj|c:\\users\\hongx\\source\\repos\\machinevision.core\\nccmodel\\nccinputparameters.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{41238BC7-743B-4B80-9707-43DB445AB8FA}|..\\MachineVision.Core\\MachineVision.Core.csproj|c:\\users\\hongx\\source\\repos\\machinevision.core\\ocr\\barcodeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{41238BC7-743B-4B80-9707-43DB445AB8FA}|..\\MachineVision.Core\\MachineVision.Core.csproj|c:\\users\\hongx\\source\\repos\\machinevision.core\\shared\\roiparameters.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{41238BC7-743B-4B80-9707-43DB445AB8FA}|..\\MachineVision.Core\\MachineVision.Core.csproj|c:\\users\\hongx\\source\\repos\\machinevision.core\\shapemodel\\runtemplateparameters.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\hongx\\AppData\\Local\\Temp\\.vsdbgsrc\\0f59a3a8a84ed4c4048df320c72c74de1bf7a047d1ed59a561dac3a34d762be6\\RegionManager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AA4F9202-85CF-4B1B-ABC6-C17AE79CE302}|..\\MachineVision.TemplateMatch\\MachineVision.TemplateMatch.csproj|c:\\users\\hongx\\source\\repos\\machinevision.templatematch\\views\\nccview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AA4F9202-85CF-4B1B-ABC6-C17AE79CE302}|..\\MachineVision.TemplateMatch\\MachineVision.TemplateMatch.csproj|c:\\users\\hongx\\source\\repos\\machinevision.templatematch\\views\\shapeview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CB957B8D-2D07-4F8A-8A90-BE3410F28F71}|MachineVision.csproj|c:\\users\\hongx\\source\\repos\\machinevision\\views\\mainview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CB957B8D-2D07-4F8A-8A90-BE3410F28F71}|MachineVision.csproj|solutionrelative:views\\mainview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\hongx\\AppData\\Local\\Temp\\.vsdbgsrc\\77b41100436b590eb7926b49a3b3da7ba3bdd9ae9a5f559f6d95d39a78bc6c15\\WeakEventManager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CB957B8D-2D07-4F8A-8A90-BE3410F28F71}|MachineVision.csproj|c:\\users\\hongx\\source\\repos\\machinevision\\views\\settingview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{CB957B8D-2D07-4F8A-8A90-BE3410F28F71}|MachineVision.csproj|solutionrelative:views\\settingview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CB957B8D-2D07-4F8A-8A90-BE3410F28F71}|MachineVision.csproj|c:\\users\\hongx\\source\\repos\\machinevision\\views\\dashboardview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{CB957B8D-2D07-4F8A-8A90-BE3410F28F71}|MachineVision.csproj|solutionrelative:views\\dashboardview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CB957B8D-2D07-4F8A-8A90-BE3410F28F71}|MachineVision.csproj|c:\\users\\hongx\\source\\repos\\machinevision\\views\\settingview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CB957B8D-2D07-4F8A-8A90-BE3410F28F71}|MachineVision.csproj|solutionrelative:views\\settingview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CB957B8D-2D07-4F8A-8A90-BE3410F28F71}|MachineVision.csproj|c:\\users\\hongx\\source\\repos\\machinevision\\converters\\colortobrushconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CB957B8D-2D07-4F8A-8A90-BE3410F28F71}|MachineVision.csproj|solutionrelative:converters\\colortobrushconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\hongx\\AppData\\Local\\Temp\\.vsdbgsrc\\6c61f992efe090b0e3dc2069cb691497edb91b0abe79cedfba804baedef8b9f9\\XamlReader.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CB957B8D-2D07-4F8A-8A90-BE3410F28F71}|MachineVision.csproj|c:\\users\\hongx\\source\\repos\\machinevision\\machinevision.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
+      "RelativeMoniker": "D:0:0:{CB957B8D-2D07-4F8A-8A90-BE3410F28F71}|MachineVision.csproj|solutionrelative:machinevision.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AA4F9202-85CF-4B1B-ABC6-C17AE79CE302}|..\\MachineVision.TemplateMatch\\MachineVision.TemplateMatch.csproj|c:\\users\\hongx\\source\\repos\\machinevision.templatematch\\views\\drawshapeview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\hongx\\AppData\\Local\\Temp\\.vsdbgsrc\\d85403fabf7af45fd78fcc73b69819a7daa330fad8ca7e092d5a3cfceda0e874\\ItemCollection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\hongx\\.nuget\\packages\\prism.dryioc\\8.1.97\\readme.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "EditProjectView.xaml",
+              "DocumentMoniker": "C:\\Users\\hongx\\source\\repos\\MachineVision.Refect\\Views\\EditProjectView.xaml",
+              "RelativeDocumentMoniker": "..\\MachineVision.Refect\\Views\\EditProjectView.xaml",
+              "ToolTip": "C:\\Users\\hongx\\source\\repos\\MachineVision.Refect\\Views\\EditProjectView.xaml",
+              "RelativeToolTip": "..\\MachineVision.Refect\\Views\\EditProjectView.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-09-26T08:30:05.334Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "EditProjectView.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\hongx\\source\\repos\\MachineVision.Refect\\Views\\EditProjectView.xaml.cs",
+              "RelativeDocumentMoniker": "..\\MachineVision.Refect\\Views\\EditProjectView.xaml.cs",
+              "ToolTip": "C:\\Users\\hongx\\source\\repos\\MachineVision.Refect\\Views\\EditProjectView.xaml.cs",
+              "RelativeToolTip": "..\\MachineVision.Refect\\Views\\EditProjectView.xaml.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAMwCoAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-25T06:56:28.763Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "TargetService.cs",
+              "DocumentMoniker": "C:\\Users\\hongx\\source\\repos\\MachineVision.Refect\\Service\\TargetService.cs",
+              "RelativeDocumentMoniker": "..\\MachineVision.Refect\\Service\\TargetService.cs",
+              "ToolTip": "C:\\Users\\hongx\\source\\repos\\MachineVision.Refect\\Service\\TargetService.cs",
+              "RelativeToolTip": "..\\MachineVision.Refect\\Service\\TargetService.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAiwBwAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T09:05:15.719Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "EditProjectViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\hongx\\source\\repos\\MachineVision.Refect\\ViewModels\\EditProjectViewModel.cs",
+              "RelativeDocumentMoniker": "..\\MachineVision.Refect\\ViewModels\\EditProjectViewModel.cs",
+              "ToolTip": "C:\\Users\\hongx\\source\\repos\\MachineVision.Refect\\ViewModels\\EditProjectViewModel.cs",
+              "RelativeToolTip": "..\\MachineVision.Refect\\ViewModels\\EditProjectViewModel.cs",
+              "ViewState": "AgIAAEEAAAAAAAAAAAAAAE8AAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-25T06:35:44.01Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MachineVision.Refect.csproj",
+              "DocumentMoniker": "C:\\Users\\hongx\\source\\repos\\MachineVision.Refect\\MachineVision.Refect.csproj",
+              "RelativeDocumentMoniker": "..\\MachineVision.Refect\\MachineVision.Refect.csproj",
+              "ToolTip": "C:\\Users\\hongx\\source\\repos\\MachineVision.Refect\\MachineVision.Refect.csproj",
+              "RelativeToolTip": "..\\MachineVision.Refect\\MachineVision.Refect.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvwQAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-09-22T06:30:07.057Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ProjectService.cs",
+              "DocumentMoniker": "C:\\Users\\hongx\\source\\repos\\MachineVision.Refect\\Service\\ProjectService.cs",
+              "RelativeDocumentMoniker": "..\\MachineVision.Refect\\Service\\ProjectService.cs",
+              "ToolTip": "C:\\Users\\hongx\\source\\repos\\MachineVision.Refect\\Service\\ProjectService.cs",
+              "RelativeToolTip": "..\\MachineVision.Refect\\Service\\ProjectService.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAArwBUAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T07:26:02.363Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "RefectEditView.cs",
+              "DocumentMoniker": "C:\\Users\\hongx\\source\\repos\\MachineVision.Shared\\Controls\\RefectEditView.cs",
+              "RelativeDocumentMoniker": "..\\MachineVision.Shared\\Controls\\RefectEditView.cs",
+              "ToolTip": "C:\\Users\\hongx\\source\\repos\\MachineVision.Shared\\Controls\\RefectEditView.cs",
+              "RelativeToolTip": "..\\MachineVision.Shared\\Controls\\RefectEditView.cs",
+              "ViewState": "AgIAAGIAAAAAAAAAAAAkwG8AAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T06:40:02.374Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "CreateProjectViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\hongx\\source\\repos\\MachineVision.Refect\\ViewModels\\CreateProjectViewModel.cs",
+              "RelativeDocumentMoniker": "..\\MachineVision.Refect\\ViewModels\\CreateProjectViewModel.cs",
+              "ToolTip": "C:\\Users\\hongx\\source\\repos\\MachineVision.Refect\\ViewModels\\CreateProjectViewModel.cs",
+              "RelativeToolTip": "..\\MachineVision.Refect\\ViewModels\\CreateProjectViewModel.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAQwB8AAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-25T05:23:31.005Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "RectangleLocationModel.cs",
+              "DocumentMoniker": "C:\\Users\\hongx\\source\\repos\\MachineVision.Refect\\Models\\RectangleLocationModel.cs",
+              "RelativeDocumentMoniker": "..\\MachineVision.Refect\\Models\\RectangleLocationModel.cs",
+              "ToolTip": "C:\\Users\\hongx\\source\\repos\\MachineVision.Refect\\Models\\RectangleLocationModel.cs",
+              "RelativeToolTip": "..\\MachineVision.Refect\\Models\\RectangleLocationModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvwoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-27T05:31:02.302Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "RectangleExtension.cs",
+              "DocumentMoniker": "C:\\Users\\hongx\\source\\repos\\MachineVision.Refect\\Extension\\RectangleExtension.cs",
+              "RelativeDocumentMoniker": "..\\MachineVision.Refect\\Extension\\RectangleExtension.cs",
+              "ToolTip": "C:\\Users\\hongx\\source\\repos\\MachineVision.Refect\\Extension\\RectangleExtension.cs",
+              "RelativeToolTip": "..\\MachineVision.Refect\\Extension\\RectangleExtension.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvwwAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-27T05:29:35.093Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "DefectViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\hongx\\source\\repos\\MachineVision.Refect\\ViewModels\\DefectViewModel.cs",
+              "RelativeDocumentMoniker": "..\\MachineVision.Refect\\ViewModels\\DefectViewModel.cs",
+              "ToolTip": "C:\\Users\\hongx\\source\\repos\\MachineVision.Refect\\ViewModels\\DefectViewModel.cs",
+              "RelativeToolTip": "..\\MachineVision.Refect\\ViewModels\\DefectViewModel.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAA8wCYAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T06:31:12.36Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "DefectView.xaml",
+              "DocumentMoniker": "C:\\Users\\hongx\\source\\repos\\MachineVision.Refect\\Views\\DefectView.xaml",
+              "RelativeDocumentMoniker": "..\\MachineVision.Refect\\Views\\DefectView.xaml",
+              "ToolTip": "C:\\Users\\hongx\\source\\repos\\MachineVision.Refect\\Views\\DefectView.xaml",
+              "RelativeToolTip": "..\\MachineVision.Refect\\Views\\DefectView.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-09-26T08:30:02.08Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "ImageEditView.cs",
+              "DocumentMoniker": "C:\\Users\\hongx\\source\\repos\\MachineVision.Shared\\Controls\\ImageEditView.cs",
+              "RelativeDocumentMoniker": "..\\MachineVision.Shared\\Controls\\ImageEditView.cs",
+              "ToolTip": "C:\\Users\\hongx\\source\\repos\\MachineVision.Shared\\Controls\\ImageEditView.cs",
+              "RelativeToolTip": "..\\MachineVision.Shared\\Controls\\ImageEditView.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvwAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-27T05:22:48.545Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "DefectModule.cs",
+              "DocumentMoniker": "C:\\Users\\hongx\\source\\repos\\MachineVision.Refect\\DefectModule.cs",
+              "RelativeDocumentMoniker": "..\\MachineVision.Refect\\DefectModule.cs",
+              "ToolTip": "C:\\Users\\hongx\\source\\repos\\MachineVision.Refect\\DefectModule.cs",
+              "RelativeToolTip": "..\\MachineVision.Refect\\DefectModule.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAUwBwAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T07:26:17.842Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "HDrawingObjectInfo.cs",
+              "DocumentMoniker": "C:\\Users\\hongx\\source\\repos\\MachineVision.Shared\\Controls\\HDrawingObjectInfo.cs",
+              "RelativeDocumentMoniker": "..\\MachineVision.Shared\\Controls\\HDrawingObjectInfo.cs",
+              "ToolTip": "C:\\Users\\hongx\\source\\repos\\MachineVision.Shared\\Controls\\HDrawingObjectInfo.cs",
+              "RelativeToolTip": "..\\MachineVision.Shared\\Controls\\HDrawingObjectInfo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvwAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-27T05:22:49.934Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "ImageEditView.xaml",
+              "DocumentMoniker": "C:\\Users\\hongx\\source\\repos\\MachineVision.Shared\\Controls\\ImageEditView.xaml",
+              "RelativeDocumentMoniker": "..\\MachineVision.Shared\\Controls\\ImageEditView.xaml",
+              "ToolTip": "C:\\Users\\hongx\\source\\repos\\MachineVision.Shared\\Controls\\ImageEditView.xaml",
+              "RelativeToolTip": "..\\MachineVision.Shared\\Controls\\ImageEditView.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-09-02T07:15:57.827Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "RefectEditView.xaml",
+              "DocumentMoniker": "C:\\Users\\hongx\\source\\repos\\MachineVision.Shared\\Controls\\RefectEditView.xaml",
+              "RelativeDocumentMoniker": "..\\MachineVision.Shared\\Controls\\RefectEditView.xaml",
+              "ToolTip": "C:\\Users\\hongx\\source\\repos\\MachineVision.Shared\\Controls\\RefectEditView.xaml",
+              "RelativeToolTip": "..\\MachineVision.Shared\\Controls\\RefectEditView.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-09-26T06:40:30.745Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Generic.xaml",
+              "DocumentMoniker": "C:\\Users\\hongx\\source\\repos\\MachineVision.Shared\\Themes\\Generic.xaml",
+              "RelativeDocumentMoniker": "..\\MachineVision.Shared\\Themes\\Generic.xaml",
+              "ToolTip": "C:\\Users\\hongx\\source\\repos\\MachineVision.Shared\\Themes\\Generic.xaml",
+              "RelativeToolTip": "..\\MachineVision.Shared\\Themes\\Generic.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-09-02T10:11:23.968Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "TemplateSetting.cs",
+              "DocumentMoniker": "C:\\Users\\hongx\\source\\repos\\MachineVision.Shared\\Setting\\TemplateSetting.cs",
+              "RelativeDocumentMoniker": "..\\MachineVision.Shared\\Setting\\TemplateSetting.cs",
+              "ToolTip": "C:\\Users\\hongx\\source\\repos\\MachineVision.Shared\\Setting\\TemplateSetting.cs",
+              "RelativeToolTip": "..\\MachineVision.Shared\\Setting\\TemplateSetting.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAswAoAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T06:06:06.255Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "BaseEntity.cs",
+              "DocumentMoniker": "C:\\Users\\hongx\\source\\repos\\MachineVision.Shared\\Service\\Tables\\BaseEntity.cs",
+              "RelativeDocumentMoniker": "..\\MachineVision.Shared\\Service\\Tables\\BaseEntity.cs",
+              "ToolTip": "C:\\Users\\hongx\\source\\repos\\MachineVision.Shared\\Service\\Tables\\BaseEntity.cs",
+              "RelativeToolTip": "..\\MachineVision.Shared\\Service\\Tables\\BaseEntity.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-23T05:42:07.352Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "RectangleSetting.cs",
+              "DocumentMoniker": "C:\\Users\\hongx\\source\\repos\\MachineVision.Shared\\Setting\\RectangleSetting.cs",
+              "RelativeDocumentMoniker": "..\\MachineVision.Shared\\Setting\\RectangleSetting.cs",
+              "ToolTip": "C:\\Users\\hongx\\source\\repos\\MachineVision.Shared\\Setting\\RectangleSetting.cs",
+              "RelativeToolTip": "..\\MachineVision.Shared\\Setting\\RectangleSetting.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFYAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T06:02:21.47Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "IProjectService.cs",
+              "DocumentMoniker": "C:\\Users\\hongx\\source\\repos\\MachineVision.Shared\\Service\\IProjectService.cs",
+              "RelativeDocumentMoniker": "..\\MachineVision.Shared\\Service\\IProjectService.cs",
+              "ToolTip": "C:\\Users\\hongx\\source\\repos\\MachineVision.Shared\\Service\\IProjectService.cs",
+              "RelativeToolTip": "..\\MachineVision.Shared\\Service\\IProjectService.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAArwA8AAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T07:16:16.725Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Project.cs",
+              "DocumentMoniker": "C:\\Users\\hongx\\source\\repos\\MachineVision.Shared\\Service\\Tables\\Project.cs",
+              "RelativeDocumentMoniker": "..\\MachineVision.Shared\\Service\\Tables\\Project.cs",
+              "ToolTip": "C:\\Users\\hongx\\source\\repos\\MachineVision.Shared\\Service\\Tables\\Project.cs",
+              "RelativeToolTip": "..\\MachineVision.Shared\\Service\\Tables\\Project.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvxcAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T07:14:42.493Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "ImageFile.cs",
+              "DocumentMoniker": "C:\\Users\\hongx\\source\\repos\\MachineVision.Refect\\UI\\ImageFile.cs",
+              "RelativeDocumentMoniker": "..\\MachineVision.Refect\\UI\\ImageFile.cs",
+              "ToolTip": "C:\\Users\\hongx\\source\\repos\\MachineVision.Refect\\UI\\ImageFile.cs",
+              "RelativeToolTip": "..\\MachineVision.Refect\\UI\\ImageFile.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAUwCEAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-25T07:29:00.181Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "DefectProfile.cs",
+              "DocumentMoniker": "C:\\Users\\hongx\\source\\repos\\MachineVision.Refect\\DefectProfile.cs",
+              "RelativeDocumentMoniker": "..\\MachineVision.Refect\\DefectProfile.cs",
+              "ToolTip": "C:\\Users\\hongx\\source\\repos\\MachineVision.Refect\\DefectProfile.cs",
+              "RelativeToolTip": "..\\MachineVision.Refect\\DefectProfile.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-23T07:57:40.451Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "DefectView.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\hongx\\source\\repos\\MachineVision.Refect\\Views\\DefectView.xaml.cs",
+              "RelativeDocumentMoniker": "..\\MachineVision.Refect\\Views\\DefectView.xaml.cs",
+              "ToolTip": "C:\\Users\\hongx\\source\\repos\\MachineVision.Refect\\Views\\DefectView.xaml.cs",
+              "RelativeToolTip": "..\\MachineVision.Refect\\Views\\DefectView.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvxQAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-25T06:56:08.11Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "CreateProjectView.xaml",
+              "DocumentMoniker": "C:\\Users\\hongx\\source\\repos\\MachineVision.Refect\\Views\\CreateProjectView.xaml",
+              "RelativeDocumentMoniker": "..\\MachineVision.Refect\\Views\\CreateProjectView.xaml",
+              "ToolTip": "C:\\Users\\hongx\\source\\repos\\MachineVision.Refect\\Views\\CreateProjectView.xaml",
+              "RelativeToolTip": "..\\MachineVision.Refect\\Views\\CreateProjectView.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-09-25T05:39:24.548Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "CreateProjectView.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\hongx\\source\\repos\\MachineVision.Refect\\Views\\CreateProjectView.xaml.cs",
+              "RelativeDocumentMoniker": "..\\MachineVision.Refect\\Views\\CreateProjectView.xaml.cs",
+              "ToolTip": "C:\\Users\\hongx\\source\\repos\\MachineVision.Refect\\Views\\CreateProjectView.xaml.cs",
+              "RelativeToolTip": "..\\MachineVision.Refect\\Views\\CreateProjectView.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvxQAAABFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-25T06:46:20.666Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "QrCodeView.xaml",
+              "DocumentMoniker": "C:\\Users\\hongx\\source\\repos\\MachineVision.OcrMatch\\Views\\QrCodeView.xaml",
+              "RelativeDocumentMoniker": "..\\MachineVision.OcrMatch\\Views\\QrCodeView.xaml",
+              "ToolTip": "C:\\Users\\hongx\\source\\repos\\MachineVision.OcrMatch\\Views\\QrCodeView.xaml",
+              "RelativeToolTip": "..\\MachineVision.OcrMatch\\Views\\QrCodeView.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-09-17T06:11:59.292Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "MachineVision.OcrMatch.csproj",
+              "DocumentMoniker": "C:\\Users\\hongx\\source\\repos\\MachineVision.OcrMatch\\MachineVision.OcrMatch.csproj",
+              "RelativeDocumentMoniker": "..\\MachineVision.OcrMatch\\MachineVision.OcrMatch.csproj",
+              "ToolTip": "C:\\Users\\hongx\\source\\repos\\MachineVision.OcrMatch\\MachineVision.OcrMatch.csproj",
+              "RelativeToolTip": "..\\MachineVision.OcrMatch\\MachineVision.OcrMatch.csproj",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAUwAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-09-17T06:11:02.716Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "MainView.xaml",
+              "DocumentMoniker": "C:\\Users\\hongx\\source\\repos\\MachineVision\\Views\\MainView.xaml",
+              "RelativeDocumentMoniker": "Views\\MainView.xaml",
+              "ToolTip": "C:\\Users\\hongx\\source\\repos\\MachineVision\\Views\\MainView.xaml",
+              "RelativeToolTip": "Views\\MainView.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-09-02T11:52:16.059Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "MachineVision.csproj",
+              "DocumentMoniker": "C:\\Users\\hongx\\source\\repos\\MachineVision\\MachineVision.csproj",
+              "RelativeDocumentMoniker": "MachineVision.csproj",
+              "ToolTip": "C:\\Users\\hongx\\source\\repos\\MachineVision\\MachineVision.csproj",
+              "RelativeToolTip": "MachineVision.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-09-02T11:50:15.762Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "DialogViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\hongx\\source\\repos\\MachineVision.Core\\DialogViewModel.cs",
+              "RelativeDocumentMoniker": "..\\MachineVision.Core\\DialogViewModel.cs",
+              "ToolTip": "C:\\Users\\hongx\\source\\repos\\MachineVision.Core\\DialogViewModel.cs",
+              "RelativeToolTip": "..\\MachineVision.Core\\DialogViewModel.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAYwBUAAABAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-01T11:45:06.701Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "NavigationViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\hongx\\source\\repos\\MachineVision.Core\\NavigationViewModel.cs",
+              "RelativeDocumentMoniker": "..\\MachineVision.Core\\NavigationViewModel.cs",
+              "ToolTip": "C:\\Users\\hongx\\source\\repos\\MachineVision.Core\\NavigationViewModel.cs",
+              "RelativeToolTip": "..\\MachineVision.Core\\NavigationViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-01T11:45:12.818Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "INavigationMenuService.cs",
+              "DocumentMoniker": "C:\\Users\\hongx\\source\\repos\\MachineVision\\Services\\INavigationMenuService.cs",
+              "RelativeDocumentMoniker": "Services\\INavigationMenuService.cs",
+              "ToolTip": "C:\\Users\\hongx\\source\\repos\\MachineVision\\Services\\INavigationMenuService.cs",
+              "RelativeToolTip": "Services\\INavigationMenuService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-04T07:42:39.359Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "NavigationMenuService.cs",
+              "DocumentMoniker": "C:\\Users\\hongx\\source\\repos\\MachineVision\\Services\\NavigationMenuService.cs",
+              "RelativeDocumentMoniker": "Services\\NavigationMenuService.cs",
+              "ToolTip": "C:\\Users\\hongx\\source\\repos\\MachineVision\\Services\\NavigationMenuService.cs",
+              "RelativeToolTip": "Services\\NavigationMenuService.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAgwCgAAABLAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-04T06:55:38.424Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "BaseService.cs",
+              "DocumentMoniker": "C:\\Users\\hongx\\source\\repos\\MachineVision.Shared\\Service\\BaseService.cs",
+              "RelativeDocumentMoniker": "..\\MachineVision.Shared\\Service\\BaseService.cs",
+              "ToolTip": "C:\\Users\\hongx\\source\\repos\\MachineVision.Shared\\Service\\BaseService.cs",
+              "RelativeToolTip": "..\\MachineVision.Shared\\Service\\BaseService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvw4AAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-23T05:47:39.484Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "App.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\hongx\\source\\repos\\MachineVision\\App.xaml.cs",
+              "RelativeDocumentMoniker": "App.xaml.cs",
+              "ToolTip": "C:\\Users\\hongx\\source\\repos\\MachineVision\\App.xaml.cs",
+              "RelativeToolTip": "App.xaml.cs",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAMwCsAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-04T07:06:27.276Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "App.xaml",
+              "DocumentMoniker": "C:\\Users\\hongx\\source\\repos\\MachineVision\\App.xaml",
+              "RelativeDocumentMoniker": "App.xaml",
+              "ToolTip": "C:\\Users\\hongx\\source\\repos\\MachineVision\\App.xaml",
+              "RelativeToolTip": "App.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-09-02T11:51:06.292Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "HWindowExtension.cs",
+              "DocumentMoniker": "C:\\Users\\hongx\\source\\repos\\MachineVision.Core\\Extension\\HWindowExtension.cs",
+              "RelativeDocumentMoniker": "..\\MachineVision.Core\\Extension\\HWindowExtension.cs",
+              "ToolTip": "C:\\Users\\hongx\\source\\repos\\MachineVision.Core\\Extension\\HWindowExtension.cs",
+              "RelativeToolTip": "..\\MachineVision.Core\\Extension\\HWindowExtension.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-18T08:18:35.287Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "AppMapper.cs",
+              "DocumentMoniker": "C:\\Users\\hongx\\source\\repos\\MachineVision.Shared\\Extension\\AppMapper.cs",
+              "RelativeDocumentMoniker": "..\\MachineVision.Shared\\Extension\\AppMapper.cs",
+              "ToolTip": "C:\\Users\\hongx\\source\\repos\\MachineVision.Shared\\Extension\\AppMapper.cs",
+              "RelativeToolTip": "..\\MachineVision.Shared\\Extension\\AppMapper.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAIwBsAAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-23T06:21:00.997Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "HWindowExtension.cs",
+              "DocumentMoniker": "C:\\Users\\hongx\\source\\repos\\MachineVision.Shared\\Extension\\HWindowExtension.cs",
+              "RelativeDocumentMoniker": "..\\MachineVision.Shared\\Extension\\HWindowExtension.cs",
+              "ToolTip": "C:\\Users\\hongx\\source\\repos\\MachineVision.Shared\\Extension\\HWindowExtension.cs",
+              "RelativeToolTip": "..\\MachineVision.Shared\\Extension\\HWindowExtension.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-11T06:12:42.009Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "MeasureService.cs",
+              "DocumentMoniker": "C:\\Users\\hongx\\source\\repos\\MachineVision.Core\\Measure\\MeasureService.cs",
+              "RelativeDocumentMoniker": "..\\MachineVision.Core\\Measure\\MeasureService.cs",
+              "ToolTip": "C:\\Users\\hongx\\source\\repos\\MachineVision.Core\\Measure\\MeasureService.cs",
+              "RelativeToolTip": "..\\MachineVision.Core\\Measure\\MeasureService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-18T06:24:28.962Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "MachineVision.Core.csproj",
+              "DocumentMoniker": "C:\\Users\\hongx\\source\\repos\\MachineVision.Core\\MachineVision.Core.csproj",
+              "RelativeDocumentMoniker": "..\\MachineVision.Core\\MachineVision.Core.csproj",
+              "ToolTip": "C:\\Users\\hongx\\source\\repos\\MachineVision.Core\\MachineVision.Core.csproj",
+              "RelativeToolTip": "..\\MachineVision.Core\\MachineVision.Core.csproj",
+              "ViewState": "AgIAAAYAAAAAAAAAAADwvxMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-08-31T01:17:32.722Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "ShapeView.xaml",
+              "DocumentMoniker": "C:\\Users\\hongx\\source\\repos\\MachineVision.TemplateMatch\\Views\\ShapeView.xaml",
+              "RelativeDocumentMoniker": "..\\MachineVision.TemplateMatch\\Views\\ShapeView.xaml",
+              "ToolTip": "C:\\Users\\hongx\\source\\repos\\MachineVision.TemplateMatch\\Views\\ShapeView.xaml",
+              "RelativeToolTip": "..\\MachineVision.TemplateMatch\\Views\\ShapeView.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-09-23T08:25:11.838Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "NccView.xaml",
+              "DocumentMoniker": "C:\\Users\\hongx\\source\\repos\\MachineVision.TemplateMatch\\Views\\NccView.xaml",
+              "RelativeDocumentMoniker": "..\\MachineVision.TemplateMatch\\Views\\NccView.xaml",
+              "ToolTip": "C:\\Users\\hongx\\source\\repos\\MachineVision.TemplateMatch\\Views\\NccView.xaml",
+              "RelativeToolTip": "..\\MachineVision.TemplateMatch\\Views\\NccView.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-09-15T05:17:45.956Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "DrawShapeView.xaml",
+              "DocumentMoniker": "C:\\Users\\hongx\\source\\repos\\MachineVision.TemplateMatch\\Views\\DrawShapeView.xaml",
+              "RelativeDocumentMoniker": "..\\MachineVision.TemplateMatch\\Views\\DrawShapeView.xaml",
+              "ToolTip": "C:\\Users\\hongx\\source\\repos\\MachineVision.TemplateMatch\\Views\\DrawShapeView.xaml",
+              "RelativeToolTip": "..\\MachineVision.TemplateMatch\\Views\\DrawShapeView.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-09-02T07:41:07.898Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "CircleMeasureView.xaml",
+              "DocumentMoniker": "C:\\Users\\hongx\\source\\repos\\MachineVision.ObjectMeasure\\Views\\CircleMeasureView.xaml",
+              "RelativeDocumentMoniker": "..\\MachineVision.ObjectMeasure\\Views\\CircleMeasureView.xaml",
+              "ToolTip": "C:\\Users\\hongx\\source\\repos\\MachineVision.ObjectMeasure\\Views\\CircleMeasureView.xaml",
+              "RelativeToolTip": "..\\MachineVision.ObjectMeasure\\Views\\CircleMeasureView.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-09-18T07:26:03.802Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "BarCodeView.xaml",
+              "DocumentMoniker": "C:\\Users\\hongx\\source\\repos\\MachineVision.OcrMatch\\Views\\BarCodeView.xaml",
+              "RelativeDocumentMoniker": "..\\MachineVision.OcrMatch\\Views\\BarCodeView.xaml",
+              "ToolTip": "C:\\Users\\hongx\\source\\repos\\MachineVision.OcrMatch\\Views\\BarCodeView.xaml",
+              "RelativeToolTip": "..\\MachineVision.OcrMatch\\Views\\BarCodeView.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-09-17T06:11:43.178Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "LocalDeformableService.cs",
+              "DocumentMoniker": "C:\\Users\\hongx\\source\\repos\\MachineVision.Core\\LocalDeformable\\LocalDeformableService.cs",
+              "RelativeDocumentMoniker": "..\\MachineVision.Core\\LocalDeformable\\LocalDeformableService.cs",
+              "ToolTip": "C:\\Users\\hongx\\source\\repos\\MachineVision.Core\\LocalDeformable\\LocalDeformableService.cs",
+              "RelativeToolTip": "..\\MachineVision.Core\\LocalDeformable\\LocalDeformableService.cs",
+              "ViewState": "AgIAAGkAAAAAAAAAAAAQwLsAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-21T06:42:23.742Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "LocalDeformableViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\hongx\\source\\repos\\MachineVision.TemplateMatch\\ViewModels\\LocalDeformableViewModel.cs",
+              "RelativeDocumentMoniker": "..\\MachineVision.TemplateMatch\\ViewModels\\LocalDeformableViewModel.cs",
+              "ToolTip": "C:\\Users\\hongx\\source\\repos\\MachineVision.TemplateMatch\\ViewModels\\LocalDeformableViewModel.cs",
+              "RelativeToolTip": "..\\MachineVision.TemplateMatch\\ViewModels\\LocalDeformableViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAABYwBMAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-21T08:13:51.239Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "MachineVision.Shared.csproj",
+              "DocumentMoniker": "C:\\Users\\hongx\\source\\repos\\MachineVision.Shared\\MachineVision.Shared.csproj",
+              "RelativeDocumentMoniker": "..\\MachineVision.Shared\\MachineVision.Shared.csproj",
+              "ToolTip": "C:\\Users\\hongx\\source\\repos\\MachineVision.Shared\\MachineVision.Shared.csproj",
+              "RelativeToolTip": "..\\MachineVision.Shared\\MachineVision.Shared.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-08-31T01:01:02.608Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "LocalDeformableView.xaml",
+              "DocumentMoniker": "C:\\Users\\hongx\\source\\repos\\MachineVision.TemplateMatch\\Views\\LocalDeformableView.xaml",
+              "RelativeDocumentMoniker": "..\\MachineVision.TemplateMatch\\Views\\LocalDeformableView.xaml",
+              "ToolTip": "C:\\Users\\hongx\\source\\repos\\MachineVision.TemplateMatch\\Views\\LocalDeformableView.xaml",
+              "RelativeToolTip": "..\\MachineVision.TemplateMatch\\Views\\LocalDeformableView.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-09-21T06:38:37.233Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 54,
+              "Title": "ShapeViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\hongx\\source\\repos\\MachineVision.TemplateMatch\\ViewModels\\ShapeViewModel.cs",
+              "RelativeDocumentMoniker": "..\\MachineVision.TemplateMatch\\ViewModels\\ShapeViewModel.cs",
+              "ToolTip": "C:\\Users\\hongx\\source\\repos\\MachineVision.TemplateMatch\\ViewModels\\ShapeViewModel.cs",
+              "RelativeToolTip": "..\\MachineVision.TemplateMatch\\ViewModels\\ShapeViewModel.cs",
+              "ViewState": "AgIAAGcAAAAAAAAAAAAewFoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-04T08:23:37.786Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 55,
+              "Title": "InputTemplateParemeters.cs",
+              "DocumentMoniker": "C:\\Users\\hongx\\source\\repos\\MachineVision.Core\\ShapeModel\\InputTemplateParemeters.cs",
+              "RelativeDocumentMoniker": "..\\MachineVision.Core\\ShapeModel\\InputTemplateParemeters.cs",
+              "ToolTip": "C:\\Users\\hongx\\source\\repos\\MachineVision.Core\\ShapeModel\\InputTemplateParemeters.cs",
+              "RelativeToolTip": "..\\MachineVision.Core\\ShapeModel\\InputTemplateParemeters.cs",
+              "ViewState": "AgIAAFcAAAAAAAAAAADwv1sAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T08:02:09.516Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "NccViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\hongx\\source\\repos\\MachineVision.TemplateMatch\\ViewModels\\NccViewModel.cs",
+              "RelativeDocumentMoniker": "..\\MachineVision.TemplateMatch\\ViewModels\\NccViewModel.cs",
+              "ToolTip": "C:\\Users\\hongx\\source\\repos\\MachineVision.TemplateMatch\\ViewModels\\NccViewModel.cs",
+              "RelativeToolTip": "..\\MachineVision.TemplateMatch\\ViewModels\\NccViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAABYwBMAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-15T06:46:20.21Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 56,
+              "Title": "TemplateMatchResult.cs",
+              "DocumentMoniker": "C:\\Users\\hongx\\source\\repos\\MachineVision.Core\\shared\\TemplateMatchResult.cs",
+              "RelativeDocumentMoniker": "..\\MachineVision.Core\\shared\\TemplateMatchResult.cs",
+              "ToolTip": "C:\\Users\\hongx\\source\\repos\\MachineVision.Core\\shared\\TemplateMatchResult.cs",
+              "RelativeToolTip": "..\\MachineVision.Core\\shared\\TemplateMatchResult.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAUwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-18T06:44:39.946Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 57,
+              "Title": "LocalDeformableRunParameters.cs",
+              "DocumentMoniker": "C:\\Users\\hongx\\source\\repos\\MachineVision.Core\\LocalDeformable\\LocalDeformableRunParameters.cs",
+              "RelativeDocumentMoniker": "..\\MachineVision.Core\\LocalDeformable\\LocalDeformableRunParameters.cs",
+              "ToolTip": "C:\\Users\\hongx\\source\\repos\\MachineVision.Core\\LocalDeformable\\LocalDeformableRunParameters.cs",
+              "RelativeToolTip": "..\\MachineVision.Core\\LocalDeformable\\LocalDeformableRunParameters.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAgwHQAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-21T07:05:28.232Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 58,
+              "Title": "DrawShapeViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\hongx\\source\\repos\\MachineVision.TemplateMatch\\ViewModels\\DrawShapeViewModel.cs",
+              "RelativeDocumentMoniker": "..\\MachineVision.TemplateMatch\\ViewModels\\DrawShapeViewModel.cs",
+              "ToolTip": "C:\\Users\\hongx\\source\\repos\\MachineVision.TemplateMatch\\ViewModels\\DrawShapeViewModel.cs",
+              "RelativeToolTip": "..\\MachineVision.TemplateMatch\\ViewModels\\DrawShapeViewModel.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAowDoAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-02T07:41:21.728Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 59,
+              "Title": "Microsoft.NET.Sdk.targets",
+              "DocumentMoniker": "C:\\Program Files\\dotnet\\sdk\\8.0.400\\Sdks\\Microsoft.NET.Sdk\\targets\\Microsoft.NET.Sdk.targets",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\..\\Program Files\\dotnet\\sdk\\8.0.400\\Sdks\\Microsoft.NET.Sdk\\targets\\Microsoft.NET.Sdk.targets",
+              "ToolTip": "C:\\Program Files\\dotnet\\sdk\\8.0.400\\Sdks\\Microsoft.NET.Sdk\\targets\\Microsoft.NET.Sdk.targets",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\Program Files\\dotnet\\sdk\\8.0.400\\Sdks\\Microsoft.NET.Sdk\\targets\\Microsoft.NET.Sdk.targets",
+              "ViewState": "AgIAAAgBAAAAAAAAAAAqwBsBAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003801|",
+              "WhenOpened": "2025-09-21T08:13:14.985Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 60,
+              "Title": "AssemblyInfo.cs",
+              "DocumentMoniker": "C:\\Users\\hongx\\source\\repos\\MachineVision\\AssemblyInfo.cs",
+              "RelativeDocumentMoniker": "AssemblyInfo.cs",
+              "ToolTip": "C:\\Users\\hongx\\source\\repos\\MachineVision\\AssemblyInfo.cs",
+              "RelativeToolTip": "AssemblyInfo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvwAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-02T12:05:16.577Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 61,
+              "Title": "TemplateType.cs",
+              "DocumentMoniker": "C:\\Users\\hongx\\source\\repos\\MachineVision.Core\\TemplateMatch\\TemplateType.cs",
+              "RelativeDocumentMoniker": "..\\MachineVision.Core\\TemplateMatch\\TemplateType.cs",
+              "ToolTip": "C:\\Users\\hongx\\source\\repos\\MachineVision.Core\\TemplateMatch\\TemplateType.cs",
+              "RelativeToolTip": "..\\MachineVision.Core\\TemplateMatch\\TemplateType.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-04T10:03:00.172Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 62,
+              "Title": "TemplateMatchModel.cs",
+              "DocumentMoniker": "C:\\Users\\hongx\\source\\repos\\MachineVision.TemplateMatch\\TemplateMatchModel.cs",
+              "RelativeDocumentMoniker": "..\\MachineVision.TemplateMatch\\TemplateMatchModel.cs",
+              "ToolTip": "C:\\Users\\hongx\\source\\repos\\MachineVision.TemplateMatch\\TemplateMatchModel.cs",
+              "RelativeToolTip": "..\\MachineVision.TemplateMatch\\TemplateMatchModel.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAAwBQAAABcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-02T07:39:53.076Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 63,
+              "Title": "CircleMeasureViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\hongx\\source\\repos\\MachineVision.ObjectMeasure\\ViewModels\\CircleMeasureViewModel.cs",
+              "RelativeDocumentMoniker": "..\\MachineVision.ObjectMeasure\\ViewModels\\CircleMeasureViewModel.cs",
+              "ToolTip": "C:\\Users\\hongx\\source\\repos\\MachineVision.ObjectMeasure\\ViewModels\\CircleMeasureViewModel.cs",
+              "RelativeToolTip": "..\\MachineVision.ObjectMeasure\\ViewModels\\CircleMeasureViewModel.cs",
+              "ViewState": "AgIAAEgAAAAAAAAAAAAowFcAAABAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-18T07:20:01.488Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 64,
+              "Title": "CircleMeasureView.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\hongx\\source\\repos\\MachineVision.ObjectMeasure\\Views\\CircleMeasureView.xaml.cs",
+              "RelativeDocumentMoniker": "..\\MachineVision.ObjectMeasure\\Views\\CircleMeasureView.xaml.cs",
+              "ToolTip": "C:\\Users\\hongx\\source\\repos\\MachineVision.ObjectMeasure\\Views\\CircleMeasureView.xaml.cs",
+              "RelativeToolTip": "..\\MachineVision.ObjectMeasure\\Views\\CircleMeasureView.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvwAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-18T05:53:58.342Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 65,
+              "Title": "MeasureRunParameters.cs",
+              "DocumentMoniker": "C:\\Users\\hongx\\source\\repos\\MachineVision.Core\\Measure\\MeasureRunParameters.cs",
+              "RelativeDocumentMoniker": "..\\MachineVision.Core\\Measure\\MeasureRunParameters.cs",
+              "ToolTip": "C:\\Users\\hongx\\source\\repos\\MachineVision.Core\\Measure\\MeasureRunParameters.cs",
+              "RelativeToolTip": "..\\MachineVision.Core\\Measure\\MeasureRunParameters.cs",
+              "ViewState": "AgIAACEAAAAAAAAAAAAowDEAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-18T06:24:05.37Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 68,
+              "Title": "ObjectMeasureModule.cs",
+              "DocumentMoniker": "C:\\Users\\hongx\\source\\repos\\MachineVision.ObjectMeasure\\ObjectMeasureModule.cs",
+              "RelativeDocumentMoniker": "..\\MachineVision.ObjectMeasure\\ObjectMeasureModule.cs",
+              "ToolTip": "C:\\Users\\hongx\\source\\repos\\MachineVision.ObjectMeasure\\ObjectMeasureModule.cs",
+              "RelativeToolTip": "..\\MachineVision.ObjectMeasure\\ObjectMeasureModule.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAABXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-18T05:52:15.355Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 69,
+              "Title": "MachineVision.ObjectMeasure.csproj",
+              "DocumentMoniker": "C:\\Users\\hongx\\source\\repos\\MachineVision.ObjectMeasure\\MachineVision.ObjectMeasure.csproj",
+              "RelativeDocumentMoniker": "..\\MachineVision.ObjectMeasure\\MachineVision.ObjectMeasure.csproj",
+              "ToolTip": "C:\\Users\\hongx\\source\\repos\\MachineVision.ObjectMeasure\\MachineVision.ObjectMeasure.csproj",
+              "RelativeToolTip": "..\\MachineVision.ObjectMeasure\\MachineVision.ObjectMeasure.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvxwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-09-18T05:51:16.965Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 72,
+              "Title": "DelegateCommand.cs",
+              "DocumentMoniker": "C:\\Users\\hongx\\AppData\\Local\\Temp\\.vsdbgsrc\\a7b133b35b4405e1c91289f2d5eb4a63a4ce8c6ee5e22762c8e07074db17714d\\DelegateCommand.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\AppData\\Local\\Temp\\.vsdbgsrc\\a7b133b35b4405e1c91289f2d5eb4a63a4ce8c6ee5e22762c8e07074db17714d\\DelegateCommand.cs",
+              "ToolTip": "C:\\Users\\hongx\\AppData\\Local\\Temp\\.vsdbgsrc\\a7b133b35b4405e1c91289f2d5eb4a63a4ce8c6ee5e22762c8e07074db17714d\\DelegateCommand.cs",
+              "RelativeToolTip": "..\\..\\..\\AppData\\Local\\Temp\\.vsdbgsrc\\a7b133b35b4405e1c91289f2d5eb4a63a4ce8c6ee5e22762c8e07074db17714d\\DelegateCommand.cs",
+              "ViewState": "AgIAAF4AAAAAAAAAAAArwGgAAAACAAAAAQAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-17T08:41:49.249Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 75,
+              "Title": "OcrModule.cs",
+              "DocumentMoniker": "C:\\Users\\hongx\\source\\repos\\MachineVision.OcrMatch\\OcrModule.cs",
+              "RelativeDocumentMoniker": "..\\MachineVision.OcrMatch\\OcrModule.cs",
+              "ToolTip": "C:\\Users\\hongx\\source\\repos\\MachineVision.OcrMatch\\OcrModule.cs",
+              "RelativeToolTip": "..\\MachineVision.OcrMatch\\OcrModule.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAADwvxYAAABJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-17T06:22:12.999Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 78,
+              "Title": "QrCodeViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\hongx\\source\\repos\\MachineVision.OcrMatch\\ViewModels\\QrCodeViewModel.cs",
+              "RelativeDocumentMoniker": "..\\MachineVision.OcrMatch\\ViewModels\\QrCodeViewModel.cs",
+              "ToolTip": "C:\\Users\\hongx\\source\\repos\\MachineVision.OcrMatch\\ViewModels\\QrCodeViewModel.cs",
+              "RelativeToolTip": "..\\MachineVision.OcrMatch\\ViewModels\\QrCodeViewModel.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAowCAAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-17T06:12:24.554Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 79,
+              "Title": "BarCodeViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\hongx\\source\\repos\\MachineVision.OcrMatch\\ViewModels\\BarCodeViewModel.cs",
+              "RelativeDocumentMoniker": "..\\MachineVision.OcrMatch\\ViewModels\\BarCodeViewModel.cs",
+              "ToolTip": "C:\\Users\\hongx\\source\\repos\\MachineVision.OcrMatch\\ViewModels\\BarCodeViewModel.cs",
+              "RelativeToolTip": "..\\MachineVision.OcrMatch\\ViewModels\\BarCodeViewModel.cs",
+              "ViewState": "AgIAAEUAAAAAAAAAAAAowAUAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-17T06:12:13.659Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 77,
+              "Title": "OcrMatchResult.cs",
+              "DocumentMoniker": "C:\\Users\\hongx\\source\\repos\\MachineVision.Core\\Ocr\\OcrMatchResult.cs",
+              "RelativeDocumentMoniker": "..\\MachineVision.Core\\Ocr\\OcrMatchResult.cs",
+              "ToolTip": "C:\\Users\\hongx\\source\\repos\\MachineVision.Core\\Ocr\\OcrMatchResult.cs",
+              "RelativeToolTip": "..\\MachineVision.Core\\Ocr\\OcrMatchResult.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAswAsAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-16T07:49:17.593Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 76,
+              "Title": "QrCodeService.cs",
+              "DocumentMoniker": "C:\\Users\\hongx\\source\\repos\\MachineVision.Core\\Ocr\\QrCodeService.cs",
+              "RelativeDocumentMoniker": "..\\MachineVision.Core\\Ocr\\QrCodeService.cs",
+              "ToolTip": "C:\\Users\\hongx\\source\\repos\\MachineVision.Core\\Ocr\\QrCodeService.cs",
+              "RelativeToolTip": "..\\MachineVision.Core\\Ocr\\QrCodeService.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAswDMAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-16T06:50:34.426Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 82,
+              "Title": "BarCodeService.cs",
+              "DocumentMoniker": "C:\\Users\\hongx\\source\\repos\\MachineVision.Core\\Ocr\\BarCodeService.cs",
+              "RelativeDocumentMoniker": "..\\MachineVision.Core\\Ocr\\BarCodeService.cs",
+              "ToolTip": "C:\\Users\\hongx\\source\\repos\\MachineVision.Core\\Ocr\\BarCodeService.cs",
+              "RelativeToolTip": "..\\MachineVision.Core\\Ocr\\BarCodeService.cs",
+              "ViewState": "AgIAAE0AAAAAAAAAAAAAwFMAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-16T06:40:25.715Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 86,
+              "Title": "NccView.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\hongx\\source\\repos\\MachineVision.TemplateMatch\\Views\\NccView.xaml.cs",
+              "RelativeDocumentMoniker": "..\\MachineVision.TemplateMatch\\Views\\NccView.xaml.cs",
+              "ToolTip": "C:\\Users\\hongx\\source\\repos\\MachineVision.TemplateMatch\\Views\\NccView.xaml.cs",
+              "RelativeToolTip": "..\\MachineVision.TemplateMatch\\Views\\NccView.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvwAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-15T05:20:54.625Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 80,
+              "Title": "NccRunParameters.cs",
+              "DocumentMoniker": "C:\\Users\\hongx\\source\\repos\\MachineVision.Core\\NccModel\\NccRunParameters.cs",
+              "RelativeDocumentMoniker": "..\\MachineVision.Core\\NccModel\\NccRunParameters.cs",
+              "ToolTip": "C:\\Users\\hongx\\source\\repos\\MachineVision.Core\\NccModel\\NccRunParameters.cs",
+              "RelativeToolTip": "..\\MachineVision.Core\\NccModel\\NccRunParameters.cs",
+              "ViewState": "AgIAAGEAAAAAAAAAAAAswGgAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T08:20:48.184Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 81,
+              "Title": "NccInputParameters.cs",
+              "DocumentMoniker": "C:\\Users\\hongx\\source\\repos\\MachineVision.Core\\NccModel\\NccInputParameters.cs",
+              "RelativeDocumentMoniker": "..\\MachineVision.Core\\NccModel\\NccInputParameters.cs",
+              "ToolTip": "C:\\Users\\hongx\\source\\repos\\MachineVision.Core\\NccModel\\NccInputParameters.cs",
+              "RelativeToolTip": "..\\MachineVision.Core\\NccModel\\NccInputParameters.cs",
+              "ViewState": "AgIAADMAAAAAAAAAAAAYwD8AAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T08:11:11.708Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 84,
+              "Title": "RunTemplateParameters.cs",
+              "DocumentMoniker": "C:\\Users\\hongx\\source\\repos\\MachineVision.Core\\ShapeModel\\RunTemplateParameters.cs",
+              "RelativeDocumentMoniker": "..\\MachineVision.Core\\ShapeModel\\RunTemplateParameters.cs",
+              "ToolTip": "C:\\Users\\hongx\\source\\repos\\MachineVision.Core\\ShapeModel\\RunTemplateParameters.cs",
+              "RelativeToolTip": "..\\MachineVision.Core\\ShapeModel\\RunTemplateParameters.cs",
+              "ViewState": "AgIAAHQAAAAAAAAAAAAuwHoAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T08:05:22.979Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 87,
+              "Title": "ShapeView.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\hongx\\source\\repos\\MachineVision.TemplateMatch\\Views\\ShapeView.xaml.cs",
+              "RelativeDocumentMoniker": "..\\MachineVision.TemplateMatch\\Views\\ShapeView.xaml.cs",
+              "ToolTip": "C:\\Users\\hongx\\source\\repos\\MachineVision.TemplateMatch\\Views\\ShapeView.xaml.cs",
+              "RelativeToolTip": "..\\MachineVision.TemplateMatch\\Views\\ShapeView.xaml.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAADwvwAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T05:54:02.736Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 83,
+              "Title": "RoiParameters.cs",
+              "DocumentMoniker": "C:\\Users\\hongx\\source\\repos\\MachineVision.Core\\shared\\RoiParameters.cs",
+              "RelativeDocumentMoniker": "..\\MachineVision.Core\\shared\\RoiParameters.cs",
+              "ToolTip": "C:\\Users\\hongx\\source\\repos\\MachineVision.Core\\shared\\RoiParameters.cs",
+              "RelativeToolTip": "..\\MachineVision.Core\\shared\\RoiParameters.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvw4AAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-11T07:14:36.305Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 67,
+              "Title": "BaseParameters.cs",
+              "DocumentMoniker": "C:\\Users\\hongx\\source\\repos\\MachineVision.Core\\shared\\BaseParameters.cs",
+              "RelativeDocumentMoniker": "..\\MachineVision.Core\\shared\\BaseParameters.cs",
+              "ToolTip": "C:\\Users\\hongx\\source\\repos\\MachineVision.Core\\shared\\BaseParameters.cs",
+              "RelativeToolTip": "..\\MachineVision.Core\\shared\\BaseParameters.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvwkAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-08T06:04:47.476Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 89,
+              "Title": "WeakEventManager.cs",
+              "DocumentMoniker": "C:\\Users\\hongx\\AppData\\Local\\Temp\\.vsdbgsrc\\77b41100436b590eb7926b49a3b3da7ba3bdd9ae9a5f559f6d95d39a78bc6c15\\WeakEventManager.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\AppData\\Local\\Temp\\.vsdbgsrc\\77b41100436b590eb7926b49a3b3da7ba3bdd9ae9a5f559f6d95d39a78bc6c15\\WeakEventManager.cs",
+              "ToolTip": "C:\\Users\\hongx\\AppData\\Local\\Temp\\.vsdbgsrc\\77b41100436b590eb7926b49a3b3da7ba3bdd9ae9a5f559f6d95d39a78bc6c15\\WeakEventManager.cs",
+              "RelativeToolTip": "..\\..\\..\\AppData\\Local\\Temp\\.vsdbgsrc\\77b41100436b590eb7926b49a3b3da7ba3bdd9ae9a5f559f6d95d39a78bc6c15\\WeakEventManager.cs",
+              "ViewState": "AgIAAHACAAAAAAAAAADwv3sCAAACAAAAAQAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-07T09:29:04.835Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 73,
+              "Title": "DashBoardViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\hongx\\source\\repos\\MachineVision\\ViewModels\\DashBoardViewModel.cs",
+              "RelativeDocumentMoniker": "ViewModels\\DashBoardViewModel.cs",
+              "ToolTip": "C:\\Users\\hongx\\source\\repos\\MachineVision\\ViewModels\\DashBoardViewModel.cs",
+              "RelativeToolTip": "ViewModels\\DashBoardViewModel.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAIwCAAAABDAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-04T08:02:04.398Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 74,
+              "Title": "NavigationItem.cs",
+              "DocumentMoniker": "C:\\Users\\hongx\\source\\repos\\MachineVision\\Models\\NavigationItem.cs",
+              "RelativeDocumentMoniker": "Models\\NavigationItem.cs",
+              "ToolTip": "C:\\Users\\hongx\\source\\repos\\MachineVision\\Models\\NavigationItem.cs",
+              "RelativeToolTip": "Models\\NavigationItem.cs",
+              "ViewState": "AgIAADgAAAAAAAAAAAAnwEEAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-04T07:42:41.624Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 88,
+              "Title": "MainView.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\hongx\\source\\repos\\MachineVision\\Views\\MainView.xaml.cs",
+              "RelativeDocumentMoniker": "Views\\MainView.xaml.cs",
+              "ToolTip": "C:\\Users\\hongx\\source\\repos\\MachineVision\\Views\\MainView.xaml.cs",
+              "RelativeToolTip": "Views\\MainView.xaml.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAiwCIAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-04T07:42:15.821Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 94,
+              "Title": "XamlReader.cs",
+              "DocumentMoniker": "C:\\Users\\hongx\\AppData\\Local\\Temp\\.vsdbgsrc\\6c61f992efe090b0e3dc2069cb691497edb91b0abe79cedfba804baedef8b9f9\\XamlReader.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\AppData\\Local\\Temp\\.vsdbgsrc\\6c61f992efe090b0e3dc2069cb691497edb91b0abe79cedfba804baedef8b9f9\\XamlReader.cs",
+              "ToolTip": "C:\\Users\\hongx\\AppData\\Local\\Temp\\.vsdbgsrc\\6c61f992efe090b0e3dc2069cb691497edb91b0abe79cedfba804baedef8b9f9\\XamlReader.cs",
+              "RelativeToolTip": "..\\..\\..\\AppData\\Local\\Temp\\.vsdbgsrc\\6c61f992efe090b0e3dc2069cb691497edb91b0abe79cedfba804baedef8b9f9\\XamlReader.cs",
+              "ViewState": "AgIAAFEBAAAAAAAAAAAEwGMBAAACAAAAAQAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-04T07:23:55.188Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 92,
+              "Title": "SettingView.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\hongx\\source\\repos\\MachineVision\\Views\\SettingView.xaml.cs",
+              "RelativeDocumentMoniker": "Views\\SettingView.xaml.cs",
+              "ToolTip": "C:\\Users\\hongx\\source\\repos\\MachineVision\\Views\\SettingView.xaml.cs",
+              "RelativeToolTip": "Views\\SettingView.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvwAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-04T07:16:21.527Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 93,
+              "Title": "ColorToBrushConverter.cs",
+              "DocumentMoniker": "C:\\Users\\hongx\\source\\repos\\MachineVision\\Converters\\ColorToBrushConverter.cs",
+              "RelativeDocumentMoniker": "Converters\\ColorToBrushConverter.cs",
+              "ToolTip": "C:\\Users\\hongx\\source\\repos\\MachineVision\\Converters\\ColorToBrushConverter.cs",
+              "RelativeToolTip": "Converters\\ColorToBrushConverter.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAwwB4AAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-04T07:14:31.729Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 70,
+              "Title": "SettingViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\hongx\\source\\repos\\MachineVision\\ViewModels\\SettingViewModel.cs",
+              "RelativeDocumentMoniker": "ViewModels\\SettingViewModel.cs",
+              "ToolTip": "C:\\Users\\hongx\\source\\repos\\MachineVision\\ViewModels\\SettingViewModel.cs",
+              "RelativeToolTip": "ViewModels\\SettingViewModel.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAkwAkAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-04T07:03:39.204Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 90,
+              "Title": "SettingView.xaml",
+              "DocumentMoniker": "C:\\Users\\hongx\\source\\repos\\MachineVision\\Views\\SettingView.xaml",
+              "RelativeDocumentMoniker": "Views\\SettingView.xaml",
+              "ToolTip": "C:\\Users\\hongx\\source\\repos\\MachineVision\\Views\\SettingView.xaml",
+              "RelativeToolTip": "Views\\SettingView.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-09-04T07:03:28.935Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 71,
+              "Title": "MainViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\hongx\\source\\repos\\MachineVision\\ViewModels\\MainViewModel.cs",
+              "RelativeDocumentMoniker": "ViewModels\\MainViewModel.cs",
+              "ToolTip": "C:\\Users\\hongx\\source\\repos\\MachineVision\\ViewModels\\MainViewModel.cs",
+              "RelativeToolTip": "ViewModels\\MainViewModel.cs",
+              "ViewState": "AgIAADAAAAAAAAAAAAAnwD8AAABLAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-04T07:00:32.298Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 95,
+              "Title": "MachineVision",
+              "DocumentMoniker": "C:\\Users\\hongx\\source\\repos\\MachineVision\\MachineVision.csproj",
+              "RelativeDocumentMoniker": "MachineVision.csproj",
+              "ToolTip": "C:\\Users\\hongx\\source\\repos\\MachineVision\\MachineVision.csproj",
+              "RelativeToolTip": "MachineVision.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-09-02T12:33:02.374Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 91,
+              "Title": "DashBoardView.xaml",
+              "DocumentMoniker": "C:\\Users\\hongx\\source\\repos\\MachineVision\\Views\\DashBoardView.xaml",
+              "RelativeDocumentMoniker": "Views\\DashBoardView.xaml",
+              "ToolTip": "C:\\Users\\hongx\\source\\repos\\MachineVision\\Views\\DashBoardView.xaml",
+              "RelativeToolTip": "Views\\DashBoardView.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-09-02T12:09:09.53Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 96,
+              "Title": "DrawShapeView.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\hongx\\source\\repos\\MachineVision.TemplateMatch\\Views\\DrawShapeView.xaml.cs",
+              "RelativeDocumentMoniker": "..\\MachineVision.TemplateMatch\\Views\\DrawShapeView.xaml.cs",
+              "ToolTip": "C:\\Users\\hongx\\source\\repos\\MachineVision.TemplateMatch\\Views\\DrawShapeView.xaml.cs",
+              "RelativeToolTip": "..\\MachineVision.TemplateMatch\\Views\\DrawShapeView.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvwAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-02T07:41:46.129Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 66,
+              "Title": "MachineVision.TemplateMatch.csproj",
+              "DocumentMoniker": "C:\\Users\\hongx\\source\\repos\\MachineVision.TemplateMatch\\MachineVision.TemplateMatch.csproj",
+              "RelativeDocumentMoniker": "..\\MachineVision.TemplateMatch\\MachineVision.TemplateMatch.csproj",
+              "ToolTip": "C:\\Users\\hongx\\source\\repos\\MachineVision.TemplateMatch\\MachineVision.TemplateMatch.csproj",
+              "RelativeToolTip": "..\\MachineVision.TemplateMatch\\MachineVision.TemplateMatch.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-09-02T07:22:53.379Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 85,
+              "Title": "RegionManager.cs",
+              "DocumentMoniker": "C:\\Users\\hongx\\AppData\\Local\\Temp\\.vsdbgsrc\\0f59a3a8a84ed4c4048df320c72c74de1bf7a047d1ed59a561dac3a34d762be6\\RegionManager.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\AppData\\Local\\Temp\\.vsdbgsrc\\0f59a3a8a84ed4c4048df320c72c74de1bf7a047d1ed59a561dac3a34d762be6\\RegionManager.cs",
+              "ToolTip": "C:\\Users\\hongx\\AppData\\Local\\Temp\\.vsdbgsrc\\0f59a3a8a84ed4c4048df320c72c74de1bf7a047d1ed59a561dac3a34d762be6\\RegionManager.cs",
+              "RelativeToolTip": "..\\..\\..\\AppData\\Local\\Temp\\.vsdbgsrc\\0f59a3a8a84ed4c4048df320c72c74de1bf7a047d1ed59a561dac3a34d762be6\\RegionManager.cs",
+              "ViewState": "AgIAANAAAAAAAAAAAAAnwPsAAAADAAAAAQAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-01T13:00:30.553Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 97,
+              "Title": "ItemCollection.cs",
+              "DocumentMoniker": "C:\\Users\\hongx\\AppData\\Local\\Temp\\.vsdbgsrc\\d85403fabf7af45fd78fcc73b69819a7daa330fad8ca7e092d5a3cfceda0e874\\ItemCollection.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\AppData\\Local\\Temp\\.vsdbgsrc\\d85403fabf7af45fd78fcc73b69819a7daa330fad8ca7e092d5a3cfceda0e874\\ItemCollection.cs",
+              "ToolTip": "C:\\Users\\hongx\\AppData\\Local\\Temp\\.vsdbgsrc\\d85403fabf7af45fd78fcc73b69819a7daa330fad8ca7e092d5a3cfceda0e874\\ItemCollection.cs",
+              "RelativeToolTip": "..\\..\\..\\AppData\\Local\\Temp\\.vsdbgsrc\\d85403fabf7af45fd78fcc73b69819a7daa330fad8ca7e092d5a3cfceda0e874\\ItemCollection.cs",
+              "ViewState": "AgIAANMEAAAAAAAAAAAQwOAEAAADAAAAAQAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-01T07:58:21.732Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 98,
+              "Title": "readme.txt",
+              "DocumentMoniker": "C:\\Users\\hongx\\.nuget\\packages\\prism.dryioc\\8.1.97\\readme.txt",
+              "RelativeDocumentMoniker": "..\\..\\..\\.nuget\\packages\\prism.dryioc\\8.1.97\\readme.txt",
+              "ToolTip": "C:\\Users\\hongx\\.nuget\\packages\\prism.dryioc\\8.1.97\\readme.txt",
+              "RelativeToolTip": "..\\..\\..\\.nuget\\packages\\prism.dryioc\\8.1.97\\readme.txt",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvwAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2025-08-31T01:25:20.393Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

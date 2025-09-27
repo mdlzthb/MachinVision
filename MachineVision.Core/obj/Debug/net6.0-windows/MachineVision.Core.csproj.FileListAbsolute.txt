@@ -1,0 +1,15 @@
+C:\Users\hongx\source\repos\MachineVision.Core\obj\Debug\net6.0-windows\MachineVision.Core.csproj.AssemblyReference.cache
+C:\Users\hongx\source\repos\MachineVision.Core\obj\Debug\net6.0-windows\MachineVision.Core.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\hongx\source\repos\MachineVision.Core\obj\Debug\net6.0-windows\MachineVision.Core.AssemblyInfoInputs.cache
+C:\Users\hongx\source\repos\MachineVision.Core\obj\Debug\net6.0-windows\MachineVision.Core.AssemblyInfo.cs
+C:\Users\hongx\source\repos\MachineVision.Core\obj\Debug\net6.0-windows\MachineVision.Core.csproj.CoreCompileInputs.cache
+C:\Users\hongx\source\repos\MachineVision.Core\bin\Debug\net6.0-windows\MachineVision.Core.deps.json
+C:\Users\hongx\source\repos\MachineVision.Core\bin\Debug\net6.0-windows\MachineVision.Core.dll
+C:\Users\hongx\source\repos\MachineVision.Core\bin\Debug\net6.0-windows\MachineVision.Core.pdb
+C:\Users\hongx\source\repos\MachineVision.Core\bin\Debug\net6.0-windows\halcondotnet.dll
+C:\Users\hongx\source\repos\MachineVision.Core\bin\Debug\net6.0-windows\halcondotnet.xml
+C:\Users\hongx\source\repos\MachineVision.Core\obj\Debug\net6.0-windows\MachineV.B2B04570.Up2Date
+C:\Users\hongx\source\repos\MachineVision.Core\obj\Debug\net6.0-windows\MachineVision.Core.dll
+C:\Users\hongx\source\repos\MachineVision.Core\obj\Debug\net6.0-windows\refint\MachineVision.Core.dll
+C:\Users\hongx\source\repos\MachineVision.Core\obj\Debug\net6.0-windows\MachineVision.Core.pdb
+C:\Users\hongx\source\repos\MachineVision.Core\obj\Debug\net6.0-windows\ref\MachineVision.Core.dll

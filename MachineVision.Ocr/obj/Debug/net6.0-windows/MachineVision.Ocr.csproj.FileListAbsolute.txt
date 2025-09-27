@@ -1,0 +1,4 @@
+C:\Users\hongx\source\repos\MachineVision.Ocr\obj\Debug\net6.0-windows\MachineVision.Ocr.csproj.AssemblyReference.cache
+C:\Users\hongx\source\repos\MachineVision.Ocr\obj\Debug\net6.0-windows\Views\QrCodeView.g.cs
+C:\Users\hongx\source\repos\MachineVision.Ocr\obj\Debug\net6.0-windows\MachineVision.Ocr_MarkupCompile.cache
+C:\Users\hongx\source\repos\MachineVision.Ocr\obj\Debug\net6.0-windows\MachineVision.Ocr_MarkupCompile.lref

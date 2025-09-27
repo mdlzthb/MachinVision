@@ -1,0 +1,28 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net6.0-windows</TargetFramework>
+	  <UseWindowsForms>true</UseWindowsForms>
+    <Nullable>enable</Nullable>
+    <UseWPF>true</UseWPF>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+
+	  <ItemGroup>
+    <PackageReference Include="MaterialDesignColors" Version="2.1.4" />
+    <PackageReference Include="MaterialDesignThemes" Version="4.9.0" />
+    <PackageReference Include="System.Drawing.Common" Version="8.0.0" />
+  </ItemGroup>
+
+	  <ItemGroup>
+	    <ProjectReference Include="..\MachineVision.Core\MachineVision.Core.csproj" />
+	    <ProjectReference Include="..\MachineVision.Shared\MachineVision.Shared.csproj" />
+	  </ItemGroup>
+
+	  <ItemGroup>
+	    <Reference Include="halcondotnet">
+	      <HintPath>D:\halcon softwave\HALCON-25.05-Progress\bin\dotnet35\halcondotnet.dll</HintPath>
+	    </Reference>
+	  </ItemGroup>
+
+</Project>
